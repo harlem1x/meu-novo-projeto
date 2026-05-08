@@ -1,0 +1,103 @@
+E M Clidenor de Freitas - onu online - mas está off 
+
+
+E M Mariano Alves de Carvalho - g3 
+
+
+
+
+
+
+======================== 
+PROTOCOLO: 2347627
+REPARO MASSIVO DE FIBRA 
+======================== 
+
+🚨 INFORMAÇÕES GERAIS 
+
+- Incidente: 
+ [ ] Backbone 
+ [x ] Link Dedicado 
+ [x ] Link Banda Larga 
+- Hora da Ocorrência (dia e hora): 
+- Equipe que abriu: 
+- Quantidade total de clientes afetados: 73 CLIENTES
+
+⚠️ DETALHES CLIENTES BUSINESS 
+- Quantidade de clientes afetados: 
+
+# Cliente 1: 
+- Cliente: us import 
+- Endereço: R. Jornalísta Josípio Lustosa com Q. 16 (Próximo à Paulo Bebidas, campo de futebol)
+- PoP: PI-TSA-MOCAMBINHO-OLT01
+- Switch/OLT/Router: 48575443C7DCDE9A
+- Porta/PON/SN: 
+
+# Cliente 2: 
+- Cliente: us import
+- Endereço: Q. Mocambinho St. à 48 com Av. Santa Joana Darc (Próximo à Paróquia Santa Joana d'Arc)
+- PoP: PI-TSA-MOCAMBINHO-OLT01
+- Switch/OLT/Router: 
+- Porta/PON/SN: 343230361D5DA5D0
+
+
+⚠️ DETALHES CLIENTES BANDA LARGA 
+- OLT: PI-TSA-MOCAMBINHO-OLT01
+- SLOT/PON: 2/10-13
+
+MARIA DA CONCEIÇÃO GOMES COSTA
+Teresina - PI
+Setor A, Quadra-43, casa-04, 04
+Mocambinho - 64010-150
+
+LAERCIO SOARES LIMA
+Teresina - PI
+CONJUNTO JOSE ALMEIDA NETO, S/N QUADRA 19 CASA 15 MOCAMBINHO 1- SETOR A
+Mocambinho - 64010-070
+
+Teresina - PI
+Quadra Mocambinho - Setor A, 33 QUADRA 41
+Mocambinho - 64010-140
+
+
+
+
+
+
+LOTE-2-RACK-5
+R. Serrita, S/N - Santa Maria da Codipi , Santa Maria
+PI-TSA-BTN-SANTAMARIA-OLT01
+50-5B-1D-5D-93-E8
+
+
+LOTE-2-RACK-6
+R. Chicó Conrado, 573-547 - Santa Rosa , Santa Maria
+PI-TSA-BTN-SANTAMARIA-OLT01
+50-5B-1D-5D-C0-30
+
+
+
+
+root / admin
+root / admin123
+root / Mk1751V*
+root / Xzsawq21
+root / Caxias_123!2923
+root / Huawei@123456
+
+- BTNETadmin
+admin / M4tr55x@
+escritorio01 / M4tr55x@
+admin / admin
+admin / Caxias2024
+
+brnxora / tY9pE7I13
+brnxora / D12hFed0w8e@
+
+
+
+
+
+Teresina - PI
+Rua Marcos Parente, 1050 CONDOMÍNIO ACQUAVILLE, Torre 1 apartamento 401
+Fátima - 64049-544
